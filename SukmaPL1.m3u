@@ -19,6 +19,36 @@ Balikpapan TV
 #EXTVLCOPT:http-user-agent=VLC/3.0.18
 http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 
+Insert TV
+#EXTINF:-1 tvg-id="m3u_44_-1356825336" tvg-name="!nsert (V+)" tvg-logo="https://images.indihometv.com/images/channels/image_ch_insert.png" group-title="NASIONAL",!nsert (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6ffb9c53af284fd590217ede1eba765e:4abf1fd26e8c45a5b6bae60cf6ffc2b9
+https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/330-aW5zZXJ0LWNoLXNjdGUzNQ/live.mpd
+
+Oxygen TV
+#EXTINF:-1 tvg-id="m3u_27_-1388255886" tvg-name="Oxygen TV" tvg-logo="https://www.oxygen.id/public/assets/logo_oxygen.png" group-title="NASIONAL",Oxygen TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+#EXTVLCOPT:http-referrer=https://oxygentv.id/
+https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
+
+Tribun News TV
+#EXTINF:-1 tvg-id="m3u_28_-122000375" tvg-name="TRIBUN NEWS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA6BYfiq2PIJR7wSvY-Dl_0DRHAYBZxepdWnvSgUxm7g&s=10" group-title="NASIONAL",TRIBUN NEWS
+#EXTVLCOPT:http-user-agent=VLC/3.0.18
+https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8
+
+Berita Saturday TV
+#EXTINF:-1 tvg-id="m3u_29_1599005511" tvg-name="BERITA SATU" tvg-logo="https://i.imgur.com/c4qsxIn.png" group-title="NASIONAL",BERITA SATU
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
+
+Lingkar TV
+#EXTINF:-1 tvg-id="m3u_30_-357721802" tvg-name="Lingkar TV" tvg-logo="https://lingkartv.com/assets/img/logo-square.png" group-title="NASIONAL",Lingkar TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+https://lingkartv.my.id/hls/lingkartv.m3u8
+
 Garuda TV
 #EXTINF:-1 tvg-id="GarudaTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png",Garuda TV
 #EXTGRP:NASIONAL
@@ -91,6 +121,16 @@ Indosiar TV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
+Indosiar(V+) TV 
+#EXTINF:-1 tvg-id="Indosiar - [Channel 78].id" tvg-name="Indosiar" tvg-logo="https://www.indosiar.com/assets/favicon.png",Indosiar (V+)
+#EXTGRP:Indonesia Channels
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
+https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
+
+
 ANTV TV
 #EXTINF:-1 tvg-id="m3u_10_-1062643277" tvg-name="ANTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeiWv-pfeDr-OZkVvMbwEcryrWApBmLYMZQy6rUefZWQQxB1oOVnzR6WX3&s=10" group-title="NASIONAL",ANTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -148,6 +188,34 @@ Nusantara TV
 #EXTVLCOPT:http-user-agent=VLC/3.0.18
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 
+ANIMAX TV
+#EXTINF:-1 tvg-id="m3u_51_1599142461" tvg-name="Animax" tvg-logo="https://object-streamo.emonaja.com/img/animax.png" group-title="NASIONAL",Animax (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
+
+Mentari TV
+#EXTINF:-1 tvg-id="m3u_53_1283259099" tvg-name="Mentari TV (Vidio)" tvg-logo="https://object-streamo.emonaja.com/img/mentaritv.png" group-title="NASIONAL",Mentari TV
+#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
+#EXTVLCOPT:http-referrer=http://www.vidio.com/
+http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash
+
+Baby Shark TV
+#EXTINF:-1 tvg-id="m3u_54_409162163" tvg-name="Baby Shark TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSk5u8qnZekBJlt1mpK1p4WqtmDfhTyPfABfWm7cN1BQ&s=10" group-title="NASIONAL",Baby Shark TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.18
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+Kids TV
+#EXTINF:-1 tvg-id="m3u_47_1280976950" tvg-name="Kids TV" tvg-logo="https://object-streamo.emonaja.com/img/kidstv.png" group-title="NASIONAL",Kids TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8
+
+Nickelodeon TV
+#EXTINF:-1 tvg-id="m3u_48_-1605427233" tvg-name="Nickelodeon" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_49.png" group-title="NASIONAL",Nickelodeon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/nikleodeon/index.m3u8
 
 
 Movies
